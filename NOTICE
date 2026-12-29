@@ -1,0 +1,9 @@
+Trim PE
+Copyright (C) 2026 WindX (windx.io) - Android application
+
+Based on MCBE Prune Tool by FoxyNoTail.
+Modified in December 2026: ported to Android, trimming logic rewritten in Java, new user interface.
+
+This program is free software: you can redistribute it and/or modify it under the terms of the
+GNU General Public License version 3 as published by the Free Software Foundation.
+It is distributed WITHOUT ANY WARRANTY. See the LICENSE file for details.
