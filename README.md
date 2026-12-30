@@ -39,8 +39,8 @@ for any damage, corruption or loss of your worlds or data**, or any other proble
 
 Trim PE is not an official Minecraft product. It is not approved by or associated with Mojang or Microsoft.
 
-## Build
-Open the `app` project in AIDE and tap **Run**.
+## Need 4GB Free ram and a good cpu
+for Larger world 
 
 ## Credits
 - Android app: WindX (Discord: windx.io)
